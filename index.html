@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_East pit</title>
+  <style>
+
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1200px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+      }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1500">
+
+    <!— GT Hazard-8 -->
+    <div class="hotspot" style="left:955px; top:407px;" onclick="openPopup('GT Hazard-8')"></div>
+    <div id="GT Hazard-8" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-8')">[x]</span>
+      <h3>GT Hazard-8</h3>
+      <p>
+       Уурхайн урд хананы 1560м-н түвшний ирмэгээр цууралт үүсэж, гулсалт явагдсан. Нуралт үүссэн хананы өндөр 20м, 1-2м суулт өгсөн бөгөөд 95м орчим урттай. Нуралт, цууралт нь хагарлын тогтворгүй бүс дэх G500 нүүрсний үеллийн дагуу явагдсан. Тухайн бүст тодорхойлсон аюултай бүсийн хүрээ рүү нэвтэрч ажиллахыг хориглоно. Хэрэв нэвтэрч ажиллах тохиолдолд заавал геотехникийн инженерийн зөвлөмж дор эрсдэлийн үнэлгээг хийсний дараа ажлыг эхлүүлэх. Аюултай бүсийн ойр орчимд тэсэлгээний ажил явагдах бол тэсэлгээний дараах үзлэг шалгалтыг нарийвчлан хийх.
+
+      <img src="GT Hazard-8.jpg" alt="GT Hazard-8 зураг">
+    </div>
+
+    <!-- GT Hazard-7 -->
+    <div class="hotspot" style="left:540px; top:792.4px;" onclick="openPopup('GT Hazard-7')"></div>
+    <div id="GT Hazard-7" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-7')">[x]</span>
+      <h3>GT Hazard-7</h3>
+      <p>
+Уурхайн урд хананы аюулгүйн тавцангийн ирмэгээр үүссэн хагарал нь гадаргын усны урсцаар идэгдэж, 20м орчим урттай нуралт үүссэн. Уг хана нь 10м өндөртэй газрын гадаргуутай ойр. Тухайн хэсэгт геотехникийн инженер болон уурхайн мастерууд тогтмол хяналт тавьж ажиллах.
+      </p>
+      <img src="GT Hazard-7.jpg" alt="GT Hazard-7 зураг">
+    </div>
+
+    <!-- GT Hazard-6 -->
+    <div class="hotspot" style="left:788.1px; top:650.4px;" onclick="openPopup('GT Hazard-6')"></div>
+    <div id="GT Hazard-6" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-6')">[x]</span>
+      <h3>GT Hazard-6</h3>
+      <p>
+     Уурхайн урд хэсгийн хажуу налуугийн суналын дагуух геологийн хагарлын бүсийн нөлөөтэй босоо үеллийн хавтгай дайрч буй хажуу налуугийн аюулгүйн тавцан дээр цууралт үүссэн. Үүссэн цууралт нь 150м орчим үргэлжилнэ. Мөн эрсдэлтэй хажуу налуугийн дээд ирмэгээр үүссэн цууралт нь тасралттай байдлаар 50м орчим үргэлжилнэ. Эрсдэлтэй хажуу налуугийн дээд ирмэгээр ажиглагдсан цууралт дээр геотехникийн мониторингийн багаж CM-22 байршуулсан. Тухайн эрсдэлтэй бүсийн доор ажиллахдаа JHA хийж ажиллах шаардлагатай.
+
+      </p>
+      <img src="GT Hazard-6.jpg" alt="GT Hazard-6 зураг">
+    </div>
+
+    <!-- GT Hazard-4 -->
+    <div class="hotspot" style="left:230.2px; top:780.3px;" onclick="openPopup('GT Hazard-4')"></div>
+    <div id="GT Hazard-4" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-4')">[x]</span>
+      <h3>GT Hazard-4</h3>
+      <p>
+        Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+
+      </p>
+            <img src="GT Hazard-4.jpg" alt= GT Hazard-4 зураг">
+    </div>
+
+    <!-- GT Hazard-3 -->
+    <div class="hotspot" style="left:300.7px; top:930.1px;" onclick="openPopup('GT Hazard-3')"></div>
+    <div id="GT Hazard-3" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-3')">[x]</span>
+      <h3>GT Hazard-3</h3>
+      <p>
+         Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+
+      </p>
+      <img src="GT Hazard-3.jpg" alt= GT Hazard-3 зураг">
+    </div>
+
+    <!-- GT Hazard-2 -->
+    <div class="hotspot" style="left:435px; top:855.3px;" onclick="openPopup('GT Hazard-2')"></div>
+    <div id="GT Hazard-2" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-2')">[x]</span>
+      <h3>GT Hazard-2</h3>
+      <p>
+      Хажуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+      </p>
+      <img src="GT Hazard-2.jpg" alt="GT Hazard-2 зураг">
+    </div>
+
+
+  </div>
+</body>
+</html>
